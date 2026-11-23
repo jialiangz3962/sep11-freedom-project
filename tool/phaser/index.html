@@ -28,12 +28,29 @@ function preload ()
 
 function create ()
 {
-      this.add.image(400, 300, 'sky');
-    this.add.image(400, 300, 'star');
+    this.add.image(400, 300, 'sky');
+    star = this.add.image(400, 300, 'star');
+
+    // Create arrow key inputs
+    cursors = this.input.keyboard.createCursorKeys();
 }
 
 function update ()
 {
+    // Move the star when arrow keys are held down
+    if (cursors.left.isDown) {
+        star.x -= 4;
+    }
+    else if (cursors.right.isDown) {
+        star.x += 4;
+    }
+
+    if (cursors.up.isDown) {
+        star.y -= 4;
+    }
+    else if (cursors.down.isDown) {
+        star.y += 4;
+    }
 }
     </script>
 

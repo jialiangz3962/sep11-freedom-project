@@ -11,6 +11,9 @@ Similar to all physics engines, q5play has basic shape codes, gravity, (x,y) pos
 
 ### 11/3/26:
 I decided to switch my tool to Phaser, as I fin d q5play difficult to install and phaser is easier to learn as it has many tutorials posted on youtube unlike q5play. For today, I decided to follow the tutorial on how to make something basic on Phaser, downloading the zip files it gave me, and messing around with the code, putting stars into the sky. I'm still learning how to implement movement into phaser as I am gonna make a game involved with movements and scoring, but that task is to be tinkered with later. Today, I installed phaser and learned how to use its framework from my very basic knowledge of js.
+
+### 11/22/26
+In my codespace, I've updated my star and sky assets into something that could make the star move when the corresponded arrow keys are held down, using the conditionals that I took from phaser, I'm able to implement movement into my code. This is a step towards me being able to create a tennis game using a pan as a racket. My next step of me working on my phaser project is trying to implement a character that could move and add a pan to it. My goal is to correctly get a sprite and use it in my freedom project so that I don't have to do too much for my project and learn phaser in the process.
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
