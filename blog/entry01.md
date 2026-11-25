@@ -2,7 +2,38 @@
 ##### 11/15/26
 
 ### Content 
-The tool that I have decided on is `phaser`. My first choice of a freedom project tool was `q5play`, but because the installation was difficult, making it hard to implement on my codespace, I switched to phaser along with my freedom project partner Helen. The reason why I am using phaser and had the idea of using q5play is because I was thinking of making a project that included physics and also game mechanics. The ways that I have tinkered with phaser is by obviously installing it onto my codepsace, take starter code from the phaser website, and using different sprites that I downloaded from their webpage onto my codespace in order to make a layout and a canvas of something that I would use to make a game. From my learning log, my creation from tinkering with phaser was a sky and a star in the middle of it using javascript.
+The tool that I have decided on is `phaser`. My first choice of a freedom project tool was `q5play`, but because the installation was difficult, making it hard to implement on my codespace, I switched to phaser along with my freedom project partner Helen. The reason why I am using phaser and had the idea of using q5play is because I was thinking of making a project that included physics and also game mechanics. The ways that I have tinkered with phaser is by obviously installing it onto my codepsace, take starter code from the phaser website, and using different sprites that I downloaded from their webpage onto my codespace in order to make a layout and a canvas of something that I would use to make a game. From my learning log, my creation from tinkering with phaser was a sky and a star in the middle of it using javascript. 
+
+The starter code that I used was 
+```js
+ var config = {
+    type: Phaser.AUTO,
+    width: 800,
+    height: 600,
+    scene: {
+        preload: preload,
+        create: create,
+        update: update
+    }
+};
+
+var game = new Phaser.Game(config);
+
+function preload ()
+{
+      this.load.image('sky', 'assets/sky.png');
+    this.load.image('star', 'assets/star.png');
+}
+
+function create ()
+{
+    this.add.image(400, 300, 'sky');
+    star = this.add.image(400, 300, 'star');
+}
+```
+You might be confused about the assets of star and sky, I downloaded the pngs from phaser and used it to create a base frame that I could possibly implement sprites into. 
+
+From tinkering, I used an 800x600 background to just creat esomething from phaser. The code uses functions and has three parts to it using preload, create, and update, using the update the game constantly changes and I can use arrow keys as it is the inputs that I could use in my game. The `var game = new Phaser.Game(config);` also sets an initialization of the code taht I could use to help support the making of my game easier. 
 
 The game that I'm creating is a tennis game where the player 1v1s bots and the game uses phaser game physics along with using pans for rackets and then a regular tennis ball. The purpose of the game is to inspire people to play more tennis as they find funny variations of the sport to find the sport more interesting.
 
