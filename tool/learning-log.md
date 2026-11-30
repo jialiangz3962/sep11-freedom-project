@@ -14,6 +14,9 @@ I decided to switch my tool to Phaser, as I fin d q5play difficult to install an
 
 ### 11/22/26
 In my codespace, I've updated my star and sky assets into something that could make the star move when the corresponded arrow keys are held down, using the conditionals that I took from phaser, I'm able to implement movement into my code. This is a step towards me being able to create a tennis game using a pan as a racket. My next step of me working on my phaser project is trying to implement a character that could move and add a pan to it. My goal is to correctly get a sprite and use it in my freedom project so that I don't have to do too much for my project and learn phaser in the process.
+
+### 11/29/26
+I saw that the star that I was using as learning phaser was going off of the screen inside of the 800x600 box that I got from phaser. So I thought that I didn't want this star to escape and then be lost into the middle of nowhere. I found from phaser documentation that there was a code call `Phaser.Math.Clamp` that would clamp the screen into the 800x600 and make it seem like a barrier the star cannot escape from. When the code was ran, I saw that a part of the star was going off the screen, so then I used `star.displayWidth` and `star.displayHeight` to cut the star off on its entirety and show the whole star without it going off of the screen. 
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
