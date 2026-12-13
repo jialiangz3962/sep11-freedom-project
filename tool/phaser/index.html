@@ -50,6 +50,11 @@ function update ()
     }
     else if (cursors.down.isDown) {
         star.y += 4;
+      // resets the star back to starting position if x is pressed.
+    if (Phaser.Input.Keyboard.JustDown(keyX)) {
+        star.x = 400;
+        star.y = 300;
+    }
     }
     //this keeps the star inside of the 800x600 box that looks like a sky
      var halfWidth = star.displayWidth / 2;
