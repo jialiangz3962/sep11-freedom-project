@@ -18,7 +18,7 @@ In my codespace, I've updated my star and sky assets into something that could m
 ### 11/29/26
 I saw that the star that I was using as learning phaser was going off of the screen inside of the 800x600 box that I got from phaser. So I thought that I didn't want this star to escape and then be lost into the middle of nowhere. I found from phaser documentation that there was a code call `Phaser.Math.Clamp` that would clamp the screen into the 800x600 and make it seem like a barrier the star cannot escape from. When the code was ran, I saw that a part of the star was going off the screen, so then I used `star.displayWidth` and `star.displayHeight` to cut the star off on its entirety and show the whole star without it going off of the screen. 
 
-### 12/7/26
+### 12/7/26 (the one that I didn't do (Sorry BIG MAC))
 So I was looking at Ryan's goblin game project and an idea came to mind. Instead of having to reset play again by reloading the page, I wanted to bring the character or sprite back to the start by pressing a button on my keyboard. So after browsing through phaser documentations, I coded into my phaser sandbox the code.
 
 ```js
@@ -30,7 +30,24 @@ if (Phaser.Input.Keyboard.JustDown(keyX)) {
 So this was my phaser code right, basically if you press x, then the `star` that is my sprite, will reset position to the coordinates assigned to that line of code. My next step for learning my tool is to make it so that when I use my arrow keys diagonally, the speed of the star doesn't increase because of constructive interference, making it so that when the star moves different directions, it will remain the same speed. 
 
 ### 12/13/26
+So I have some news to bring. My code was actually really confusing because when the reset was tried, it could only work when I was holding the down arrow button. The reason for that is because inside of my `update()`, I wrote the code inside of the closing curly bracket on my control of the down arrow. I also added something else to the `create()` part of my phaser sandbox. The code goes something like
+```js
 
+ keyX = this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.X);
+
+____________________________________________________________________________________________________
+
+ else if (cursors.down.isDown) {
+        star.y += 4;
+      // resets the star back to starting position if x is pressed.
+    }
+    // resets the star back to starting position if x is pressed.
+    if (Phaser.Input.Keyboard.JustDown(keyX)) {
+        star.x = 400;
+        star.y = 300;
+    }
+```
+First off, I realized that the keyX in the position reset was not defined, however, the reset was still functionable. SO I used ` this.input.keyboard.addKey()` to add the input from phaser into my sandbox. Now, as for where I found the code from, obviously it was from phaser documentation. I get everything there. Furthermore, the code on the second part shows the seperation of the closing brackets. Before the changes, because the codee was inside of the same brackets as the cursor down, I could only reset when I was holding the key down. Now, I don't have to press anything besides `X` on my keyboard to reset the position.
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
